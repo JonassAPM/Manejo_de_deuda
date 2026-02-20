@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Deudas Estudiantiles</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Gestor de Deudas Estudiantiles</h1>
+            <p class="subtitle">Panel de administración de deudas y moras pro Mayra</p>
+        </header>
+
+        <div class="dashboard-grid">
+            <div class="card form-card">
+                <h2>Registrar Nueva Deuda</h2>
+                <form id="deudaForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre del Estudiante</label>
+                        <input type="text" id="nombre" required placeholder="Ej. Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="monto">Deuda Inicial ($)</label>
+                        <input type="number" id="monto" required min="0" placeholder="Ej. 1000">
+                    </div>
+                    <div class="form-group">
+                        <label for="fecha">Fecha de la Infracción</label>
+                        <input type="date" id="fecha" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Añadir a la lista</button>
+                </form>
+            </div>
+
+            <div class="card table-card">
+                <h2>Lista de Deudores</h2>
+                <div class="table-responsive">
+                    <table id="tablaDeudores">
+                        <thead>
+                            <tr>
+                                <th>Estudiante</th>
+                                <th>Deuda Base</th>
+                                <th>Días Transcurridos</th>
+                                <th>Total a Pagar</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="listaCuerpo">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
